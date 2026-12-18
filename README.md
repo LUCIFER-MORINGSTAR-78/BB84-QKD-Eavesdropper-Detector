@@ -116,7 +116,6 @@ BB84-QKD-Eavesdropper-Detector/
 |   |-- graphs/
 |   `-- experimental CSV files
 |-- docs/
-|-- notebooks/
 |-- requirements.txt
 `-- README.md
 ```
@@ -231,7 +230,7 @@ Evaluates combinations of Eve interception rates, channel noise probabilities, a
 
 The experiment scripts save their CSV results and graphs under `results/`. Some experiments perform thousands of simulations and may take longer to finish.
 
-`plot_results.py` is a legacy plotting utility containing hard-coded interception results. It has no main guard and executes file-writing operations when imported, so it is not listed as a primary experiment command.
+`plot_results.py` is a legacy plotting utility containing hard-coded recorded interception results. Its plotting and file-writing workflow runs only when explicitly executed, because it is protected by a `main()` function and an `if __name__ == "__main__": main()` guard. It is separate from the primary experiment commands.
 
 ## 10. Representative experimental results
 
