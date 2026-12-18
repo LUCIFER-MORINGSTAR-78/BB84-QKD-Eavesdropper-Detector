@@ -1,0 +1,6 @@
+eve_interception_percent,trials,mean_sifted_bits,mean_actual_qber_percent,mean_sample_qber_percent,detected_trials,missed_trials,detection_rate_percent,threshold_percent
+0.0,30,503.67,0.0,0.0,0,30,0.0,11.0
+25.0,30,500.47,6.409,7.341,3,27,10.0,11.0
+50.0,30,502.77,12.224,12.155,22,8,73.33,11.0
+75.0,30,502.23,18.766,18.921,29,1,96.67,11.0
+100.0,30,501.17,25.487,25.306,30,0,100.0,11.0
